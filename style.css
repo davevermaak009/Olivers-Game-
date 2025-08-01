@@ -1,0 +1,72 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  padding: 20px;
+}
+
+button {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#blocksContainer {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: nowrap; /* Keep in one row */
+  margin-bottom: 10px;
+}
+
+.block {
+  width: 40px;
+  height: 50px;
+  border: 2px solid #007BFF;
+  border-radius: 6px;
+  font-size: 32px;
+  font-weight: bold;
+  line-height: 50px;
+  text-align: center;
+  user-select: none;
+  background: white;
+  transition: background-color 0.3s ease;
+}
+
+#inputContainer {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: nowrap; /* Keep inputs in one row */
+}
+
+input.letterInput {
+  width: 40px;
+  height: 50px;
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  border: 2px solid #007BFF;
+  border-radius: 6px;
+  outline: none;
+  text-transform: lowercase;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+input.letterInput.correct {
+  background-color: #c8e6c9; /* green */
+  border-color: #2e7d32;
+  color: #2e7d32;
+}
+
+input.letterInput.incorrect {
+  background-color: #ffcdd2; /* red */
+  border-color: #c62828;
+  color: #c62828;
+}
